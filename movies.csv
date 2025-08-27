@@ -1,0 +1,11 @@
+Movie,Genre,Duration,Rating,Budget
+MovieA,Action,140,8.2,100
+MovieB,Romance,120,6.5,40
+MovieC,Comedy,90,7.1,30
+MovieD,Action,160,8.8,120
+MovieE,Horror,100,5.4,20
+MovieF,Comedy,110,7.8,50
+MovieG,Romance,130,6.9,45
+MovieH,Action,150,8.5,110
+MovieI,Horror,95,5.9,25
+MovieJ,Comedy,105,7.2,35
